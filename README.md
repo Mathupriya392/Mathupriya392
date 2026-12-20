@@ -6,26 +6,21 @@
 
 I'm passionate about building web applications and learning new technologies. I enjoy solving problems and improving my programming skills.
 
-## 🛠️ Technical Skills
 
-**Programming Languages**
-- Java
-- Python
-- JavaScript
+## 🛠️ Tech Stack & Skills
 
-**Frontend Development**
-- HTML
-- CSS
-- React.js
+### Programming Languages
+[![My Skills](https://skillicons.dev/icons?i=java,python,js)](https://skillicons.dev)
 
-**Database**
-- MySQL
+### Frontend Development
+[![My Skills](https://skillicons.dev/icons?i=html,css,react)](https://skillicons.dev)
 
-**Tools**
-- Git
-- GitHub
-- VS Code
+### Database & Tools
+[![My Skills](https://skillicons.dev/icons?i=mysql,git,github,vscode)](https://skillicons.dev)
+
+### Other Skills
 - Power BI
+- SQL
 
 ## 🎯 Career Goal
 
